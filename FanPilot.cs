@@ -37,6 +37,11 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
+[assembly: System.Reflection.AssemblyTitle("FanPilot")]
+[assembly: System.Reflection.AssemblyProduct("FanPilot")]
+[assembly: System.Reflection.AssemblyVersion("1.0.0")]
+[assembly: System.Reflection.AssemblyCopyright("Copyright © 2026 Kent Rato. MIT License.")]
+
 static class EC
 {
     [DllImport("TVicPort.dll")] static extern int OpenTVicPort();
