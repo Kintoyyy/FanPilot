@@ -82,4 +82,8 @@ The dashboard runs without admin rights and talks to the service over a named pi
 
 If you'd like a longer-established option or have a dual-fan ThinkPad, try [TPFanCtrl2](https://github.com/Shuzhengz/TPFanCtrl2).
 
+## Licence
+
+FanPilot is released under the [MIT Licence](LICENSE). That covers FanPilot's own code, not the TVicPort driver, which has EnTech's terms.
+
 FanPilot isn't affiliated with Lenovo. ThinkPad is a trademark of Lenovo.
