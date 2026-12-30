@@ -1,0 +1,5 @@
+bin/
+*.exe
+/*.png
+# EnTech's TVicPort driver: free for personal use, but not ours to redistribute
+TVicPort*
