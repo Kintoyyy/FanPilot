@@ -32,18 +32,10 @@ It has only been tested on a **ThinkPad T14 Gen 5 (Intel) with Windows 11**. It 
 
 ## Install
 
-There's no download yet, so you build it yourself. It takes a few seconds and uses the C# compiler that comes with Windows.
-
 1. **Get the TVicPort driver.** FanPilot needs `TVicPort64.sys` and `TVicPort.dll`, which the original [TPFanControl](https://sourceforge.net/projects/tp4xfancontrol/) installs. They aren't included here because their licence doesn't allow it.
 2. **Close TPFanControl** and stop it from starting with Windows, so the two don't fight over the fan.
-3. **Build and install**, then accept the admin prompt:
-
-   ```powershell
-   git clone https://github.com/Kintoyyy/FanPilot.git
-   cd FanPilot
-   .\build.cmd
-   Start-Process bin\FanPilot.exe --install -Verb RunAs
-   ```
+3. **Download the zip** from the [latest release](https://github.com/Kintoyyy/FanPilot/releases/latest) and extract it.
+4. **Open `FanPilot.exe`**, click **Install service** and accept the admin prompt. Windows may warn about an unknown publisher, because the app isn't signed.
 
 FanPilot keeps its own copy of the driver, so you can remove TPFanControl afterwards.
 
@@ -54,6 +46,17 @@ Start-Process "${env:ProgramFiles(x86)}\FanPilot\FanPilot.exe" --uninstall -Verb
 ```
 
 If battery mode is on, turn it off first so your power settings are restored.
+
+### Build it yourself
+
+It takes a few seconds and uses the C# compiler that comes with Windows:
+
+```powershell
+git clone https://github.com/Kintoyyy/FanPilot.git
+cd FanPilot
+.\build.cmd
+Start-Process bin\FanPilot.exe --install -Verb RunAs
+```
 
 ## Good to know
 
